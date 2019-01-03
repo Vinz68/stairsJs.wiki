@@ -7,6 +7,7 @@ The goal of this project is to build a nice led-light for my stairs (which I ren
 
 ## Hardware
 List of each component and link to specification
+![PIR detector](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Image01.png)
 
 | Picture 	| Quantity 	| Component | Remark / Chosen Mode 	|
 |---	|---	|---	|---	|
