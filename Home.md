@@ -21,4 +21,11 @@ List of each component and link to specification
 
 ## Electric Scheme
 
-![Schema](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Schema.png) 
+![Schema](https://github.com/Vinz68/stairsJs/blob/master/doc/scheme/schema.png) 
+
+
+## Program pin usage
+
+![Schema](https://github.com/Vinz68/stairsJs/blob/master/doc/scheme/pin-usage.jpg) 
+
+
