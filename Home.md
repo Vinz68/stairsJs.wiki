@@ -1,6 +1,8 @@
 # Welcome to the stairsJs wiki!
- StairsJs is a minimal NodeJS app to automatically drive the stairs LED lights using 2 passive infra red detectors (PIRs) and uses the current sunset and sunrise times to activate the stair LED lights when someone enters the PIR detection zone.
-It uses logging (bunyan) and of course GPIO (onoff) packages.
+StairsJs is a minimal NodeJS app to automatically drive the stairs LED lights using 2 passive infra red detectors (PIRs) and uses the current sunset and sunrise times to activate the stair LED lights when someone enters the PIR detection zone.
+It uses a few packages for logging (bunyan) and of driving the input and outputs: GPIO (onoff).
+It can run by it own (after installation no internet required).
+Currently working on a client app (react application) to show the status and give control to the stairs program ; but this is optional and not required.
 
 ## Purpose 
 The goal of this project is to build a nice led-light for my stairs (which I renovated recently) and to learn the raspberry PI, nodeJS and GPIO programming
