@@ -25,6 +25,7 @@ List of each component and link to specification
 
 ![Schema](https://github.com/Vinz68/stairsJs/blob/master/doc/scheme/schema.png) 
 
+I should use a tool to make it better looking...someday...
 
 ## Program pin usage
 
