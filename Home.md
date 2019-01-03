@@ -11,7 +11,7 @@ List of each component and link to specification
 
 | Picture 	| Quantity 	| Component | Remark / Chosen Mode 	|
 |---	|---	|---	|---	|
-| ![PIR detector](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Image01.png)   | 2 	| Passive Infra Red (PIR) Detector 	| SR501 HC-SR501 IR Pyroelectric Infrared PIR module Motion Sensor Detector	|
+| ![PIR detector](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Image01.png)   | 2 	| Passive Infra Red (PIR) Detector 	| SR501 HC-SR501 [IR Pyroelectric Infrared PIR module Motion Sensor Detector](https://www.aliexpress.com/item/Free-Shipping-1PCS-SR501-HC-SR501-Adjust-IR-Pyroelectric-Infrared-PIR-module-Motion-Sensor-Detector-Module/1874938103.html?spm=a2g0s.9042311.0.0.q8TePV)	|
 | ![Relais](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Image02.png) 	| #stairs 	|  Relays (to switch on the Led Strips with 12 VDC)	| Depending the number of stairs, buy enough relais, or combine with one or more 8 channel relays. 8 Channel DC 5V Relay	|
 | ![LED Strip](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Image03.png) 	| #stairs 	| Flexible Led Strips 	| Buy two or more  5m led strip and cut for each stair the needed stair length. SMD 2835 Flexible LED Strip 120led/m 600Leds 	|
 | ![5V Power](https://github.com/Vinz68/stairsJs/blob/master/doc/components/Components_files/Image04.png) 	| 1 	| 5 Volt Power supply 	|  Stable 5V for the Controller DC step-down Converter Module 24 / 12V to 5V / 5A power supply	|
